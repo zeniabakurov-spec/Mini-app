@@ -1,0 +1,19 @@
+{
+  "name": "Мини-маркет",
+  "short_name": "Мини-маркет",
+  "description": "Доска объявлений: лента товаров, поиск, публикация объявлений и избранное.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#007AFF",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
